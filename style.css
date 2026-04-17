@@ -1,0 +1,22 @@
+/* 1-mashq */
+h1 {
+    background: linear-gradient(to right, red, blue);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+/* 2-mashq */
+h1 {
+    font-size: clamp(20px, 5vw, 50px);
+}
+/* 3-mashq */
+.box {
+    aspect-ratio: 16/9;
+}
+/* 4-mashq */
+img {
+    object-fit: cover;
+}
+/* 5-mashq */
+html {
+    scroll-behavior: smooth;
+}
